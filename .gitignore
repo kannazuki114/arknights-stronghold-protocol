@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.runtime/
+run_state.json
+# gitignore 只控制版本跟踪；打包时须另行排除运行期账本与缓存。
